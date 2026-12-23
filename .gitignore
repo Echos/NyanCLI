@@ -1,0 +1,11 @@
+/nyancli
+/nyancli-gui
+*.exe
+*.test
+*.out
+/dist/
+/nyancli-data/
+nyancli.local.toml
+.env
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: var(--bg, #1e1e2e); }
+#wrap { position: absolute; inset: 0; padding: 4px 6px; box-sizing: border-box; }
+#term { position: absolute; inset: 4px 6px; }
+#overlay { position: absolute; left: 0; top: 0; pointer-events: none; }
+#overlay img { position: absolute; image-rendering: auto; }
+#overlay video { position: absolute; background: #000; }
+.xterm .xterm-viewport { overflow-y: hidden !important; }
